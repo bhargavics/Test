@@ -8,3 +8,5 @@ Dhruva, you create a branch and start adding your text here
 This is an edit from branch 
 
 currently new line 7 is not seen in the branch
+
+now i can see changes from sub-branches too in main branch 
