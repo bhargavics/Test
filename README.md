@@ -14,3 +14,5 @@ now i can see changes from sub-branches too in main branch
 Sub-branch, confirm if you can you see the changes. 
 
 Yes, sub-branch is able to see the changes
+
+main branch is able to see merge pull changes from sub branch
