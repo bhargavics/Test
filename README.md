@@ -10,3 +10,5 @@ This is an edit from branch
 currently new line 7 is not seen in the branch
 
 now i can see changes from sub-branches too in main branch 
+
+Sub-branch, confirm if you can you see the changes. 
