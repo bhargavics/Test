@@ -6,3 +6,5 @@ This a is a new file to learn how to push and create branches
 Dhruva, you create a branch and start adding your text here
 
 This is an edit from branch 
+
+currently new line 7 is not seen in the branch
